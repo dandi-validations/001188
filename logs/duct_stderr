@@ -1,0 +1,266 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:51:35,880 [    INFO] Validating 233 files
+2026-12-19 12:51:45,743 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:46,652 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:46,671 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:46,793 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:46,833 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:46,835 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:47,052 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:47,196 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:51:47,203 [    INFO] [1/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-06-01_ophys.nwb: 3 issues
+2026-12-19 12:51:47,827 [    INFO] [2/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-06-02_ophys.nwb: 3 issues
+2026-12-19 12:51:48,056 [    INFO] [3/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-04-29_ophys.nwb: 3 issues
+2026-12-19 12:51:48,130 [    INFO] [4/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-06-09_ophys.nwb: 3 issues
+2026-12-19 12:51:48,198 [    INFO] [5/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-04-28_ophys.nwb: 3 issues
+2026-12-19 12:51:48,233 [    INFO] [6/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-05-01_ophys.nwb: 3 issues
+2026-12-19 12:51:48,309 [    INFO] [7/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-06-08_ophys.nwb: 3 issues
+2026-12-19 12:51:48,620 [    INFO] [8/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-04-30_ophys.nwb: 3 issues
+2026-12-19 12:51:50,588 [    INFO] [9/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-06_ophys.nwb: 3 issues
+2026-12-19 12:51:51,827 [    INFO] [10/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-22_ophys.nwb: 3 issues
+2026-12-19 12:51:51,913 [    INFO] [11/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-07_ophys.nwb: 3 issues
+2026-12-19 12:51:52,092 [    INFO] [12/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-12_ophys.nwb: 3 issues
+2026-12-19 12:51:52,424 [    INFO] [13/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-09_ophys.nwb: 3 issues
+2026-12-19 12:51:52,749 [    INFO] [14/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-16_ophys.nwb: 3 issues
+2026-12-19 12:51:52,868 [    INFO] [15/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-19 12:51:52,996 [    INFO] [16/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-14_ophys.nwb: 3 issues
+2026-12-19 12:51:54,468 [    INFO] [17/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-20_ophys.nwb: 3 issues
+2026-12-19 12:51:55,608 [    INFO] [18/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-15_ophys.nwb: 3 issues
+2026-12-19 12:51:55,837 [    INFO] [19/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-17_ophys.nwb: 3 issues
+2026-12-19 12:51:56,269 [    INFO] [20/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-28_ophys.nwb: 3 issues
+2026-12-19 12:51:56,463 [    INFO] [21/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-05_ophys.nwb: 3 issues
+2026-12-19 12:51:56,611 [    INFO] [22/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-31_ophys.nwb: 3 issues
+2026-12-19 12:51:56,828 [    INFO] [23/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-10-19_ophys.nwb: 3 issues
+2026-12-19 12:51:57,300 [    INFO] [24/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-11-04_ophys.nwb: 3 issues
+2026-12-19 12:51:58,273 [    INFO] [25/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-08_ophys.nwb: 3 issues
+2026-12-19 12:51:59,497 [    INFO] [26/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-03_ophys.nwb: 3 issues
+2026-12-19 12:51:59,856 [    INFO] [27/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-18_ophys.nwb: 3 issues
+2026-12-19 12:52:00,219 [    INFO] [28/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-26_ophys.nwb: 3 issues
+2026-12-19 12:52:00,297 [    INFO] [29/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-30_ophys.nwb: 3 issues
+2026-12-19 12:52:00,616 [    INFO] [30/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-19 12:52:00,751 [    INFO] [31/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-19 12:52:01,318 [    INFO] [32/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-15_ophys.nwb: 3 issues
+2026-12-19 12:52:02,262 [    INFO] [33/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-11-09_ophys.nwb: 3 issues
+2026-12-19 12:52:03,150 [    INFO] [34/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-08_ophys.nwb: 3 issues
+2026-12-19 12:52:03,916 [    INFO] [35/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-04_ophys.nwb: 3 issues
+2026-12-19 12:52:04,113 [    INFO] [36/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-19 12:52:04,291 [    INFO] [37/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-12_ophys.nwb: 3 issues
+2026-12-19 12:52:04,360 [    INFO] [38/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-21_ophys.nwb: 3 issues
+2026-12-19 12:52:04,901 [    INFO] [39/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-19 12:52:05,024 [    INFO] [40/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-18_ophys.nwb: 3 issues
+2026-12-19 12:52:05,826 [    INFO] [41/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-27_ophys.nwb: 3 issues
+2026-12-19 12:52:06,794 [    INFO] [42/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-16_ophys.nwb: 3 issues
+2026-12-19 12:52:07,620 [    INFO] [43/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-06_ophys.nwb: 3 issues
+2026-12-19 12:52:07,739 [    INFO] [44/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-09_ophys.nwb: 3 issues
+2026-12-19 12:52:08,173 [    INFO] [45/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-23_ophys.nwb: 3 issues
+2026-12-19 12:52:08,451 [    INFO] [46/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-10_ophys.nwb: 3 issues
+2026-12-19 12:52:08,658 [    INFO] [47/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-31_ophys.nwb: 3 issues
+2026-12-19 12:52:08,696 [    INFO] [48/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-29_ophys.nwb: 3 issues
+2026-12-19 12:52:09,490 [    INFO] [49/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-07_ophys.nwb: 3 issues
+2026-12-19 12:52:10,721 [    INFO] [50/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-22_ophys.nwb: 3 issues
+2026-12-19 12:52:11,192 [    INFO] [51/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-12-07_ophys.nwb: 3 issues
+2026-12-19 12:52:11,730 [    INFO] [52/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-11-27_ophys.nwb: 3 issues
+2026-12-19 12:52:11,978 [    INFO] [53/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-19 12:52:12,413 [    INFO] [54/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-11-26_ophys.nwb: 3 issues
+2026-12-19 12:52:12,486 [    INFO] [55/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2023-01-02_ophys.nwb: 3 issues
+2026-12-19 12:52:12,758 [    INFO] [56/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-12-09_ophys.nwb: 3 issues
+2026-12-19 12:52:12,998 [    INFO] [57/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2022-12-14_ophys.nwb: 3 issues
+2026-12-19 12:52:14,519 [    INFO] [58/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-30_ophys.nwb: 3 issues
+2026-12-19 12:52:14,805 [    INFO] [59/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-12-06_ophys.nwb: 3 issues
+2026-12-19 12:52:14,841 [    INFO] [60/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-10-02_ophys.nwb: 3 issues
+2026-12-19 12:52:15,559 [    INFO] [61/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-12-05_ophys.nwb: 3 issues
+2026-12-19 12:52:15,922 [    INFO] [62/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-11-08_ophys.nwb: 3 issues
+2026-12-19 12:52:16,442 [    INFO] [63/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-11-07_ophys.nwb: 3 issues
+2026-12-19 12:52:16,767 [    INFO] [64/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-12-04_ophys.nwb: 3 issues
+2026-12-19 12:52:16,941 [    INFO] [65/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-11-09_ophys.nwb: 3 issues
+2026-12-19 12:52:18,024 [    INFO] [66/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-10-01_ophys.nwb: 3 issues
+2026-12-19 12:52:18,696 [    INFO] [67/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-10-03_ophys.nwb: 3 issues
+2026-12-19 12:52:18,910 [    INFO] [68/233] sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-01_ophys.nwb: 3 issues
+2026-12-19 12:52:19,348 [    INFO] [69/233] sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-27_ophys.nwb: 3 issues
+2026-12-19 12:52:20,028 [    INFO] [70/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-27_ophys.nwb: 3 issues
+2026-12-19 12:52:20,473 [    INFO] [71/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-10_ophys.nwb: 3 issues
+2026-12-19 12:52:20,887 [    INFO] [72/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-28_ophys.nwb: 3 issues
+2026-12-19 12:52:20,921 [    INFO] [73/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-07-15_ophys.nwb: 3 issues
+2026-12-19 12:52:21,855 [    INFO] [74/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-27_ophys.nwb: 3 issues
+2026-12-19 12:52:22,682 [    INFO] [75/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-06-07_ophys.nwb: 3 issues
+2026-12-19 12:52:23,125 [    INFO] [76/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-08_ophys.nwb: 3 issues
+2026-12-19 12:52:23,250 [    INFO] [77/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2023-01-02_ophys.nwb: 3 issues
+2026-12-19 12:52:23,878 [    INFO] [78/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-07_ophys.nwb: 3 issues
+2026-12-19 12:52:24,039 [    INFO] [79/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-29_ophys.nwb: 3 issues
+2026-12-19 12:52:24,717 [    INFO] [80/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-07-13_ophys.nwb: 3 issues
+2026-12-19 12:52:24,985 [    INFO] [81/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-10_ophys.nwb: 3 issues
+2026-12-19 12:52:25,186 [    INFO] [82/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2022-12-21_ophys.nwb: 3 issues
+2026-12-19 12:52:26,203 [    INFO] [83/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-08_ophys.nwb: 3 issues
+2026-12-19 12:52:26,947 [    INFO] [84/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-06-09_ophys.nwb: 3 issues
+2026-12-19 12:52:27,113 [    INFO] [85/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-15_ophys.nwb: 3 issues
+2026-12-19 12:52:27,396 [    INFO] [86/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-29_ophys.nwb: 3 issues
+2026-12-19 12:52:27,877 [    INFO] [87/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-14_ophys.nwb: 3 issues
+2026-12-19 12:52:28,408 [    INFO] [88/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-06-08_ophys.nwb: 3 issues
+2026-12-19 12:52:29,352 [    INFO] [89/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-07-12_ophys.nwb: 3 issues
+2026-12-19 12:52:29,417 [    INFO] [90/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2022-12-23_ophys.nwb: 3 issues
+2026-12-19 12:52:30,087 [    INFO] [91/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-19_ophys.nwb: 3 issues
+2026-12-19 12:52:30,712 [    INFO] [92/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-26_ophys.nwb: 3 issues
+2026-12-19 12:52:31,325 [    INFO] [93/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2023-01-04_ophys.nwb: 3 issues
+2026-12-19 12:52:31,454 [    INFO] [94/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-09_ophys.nwb: 3 issues
+2026-12-19 12:52:31,722 [    INFO] [95/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-06-17_ophys.nwb: 3 issues
+2026-12-19 12:52:31,989 [    INFO] [96/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-13_ophys.nwb: 3 issues
+2026-12-19 12:52:33,118 [    INFO] [97/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-14_ophys.nwb: 3 issues
+2026-12-19 12:52:33,561 [    INFO] [98/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-12_ophys.nwb: 3 issues
+2026-12-19 12:52:34,347 [    INFO] [99/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-04-28_ophys.nwb: 3 issues
+2026-12-19 12:52:34,522 [    INFO] [100/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-09_ophys.nwb: 3 issues
+2026-12-19 12:52:35,037 [    INFO] [101/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-21_ophys.nwb: 3 issues
+2026-12-19 12:52:35,335 [    INFO] [102/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-01-17_ophys.nwb: 3 issues
+2026-12-19 12:52:35,418 [    INFO] [103/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-19_ophys.nwb: 3 issues
+2026-12-19 12:52:35,793 [    INFO] [104/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-15_ophys.nwb: 3 issues
+2026-12-19 12:52:37,083 [    INFO] [105/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-15_ophys.nwb: 3 issues
+2026-12-19 12:52:37,440 [    INFO] [106/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-23_ophys.nwb: 3 issues
+2026-12-19 12:52:38,083 [    INFO] [107/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2022-01-07_ophys.nwb: 3 issues
+2026-12-19 12:52:38,537 [    INFO] [108/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-07_ophys.nwb: 3 issues
+2026-12-19 12:52:39,121 [    INFO] [109/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-17_ophys.nwb: 3 issues
+2026-12-19 12:52:39,549 [    INFO] [110/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-25_ophys.nwb: 3 issues
+2026-12-19 12:52:39,826 [    INFO] [111/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-05-23_ophys.nwb: 3 issues
+2026-12-19 12:52:39,938 [    INFO] [112/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-18_ophys.nwb: 3 issues
+2026-12-19 12:52:40,824 [    INFO] [113/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-15_ophys.nwb: 3 issues
+2026-12-19 12:52:41,740 [    INFO] [114/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-19_ophys.nwb: 3 issues
+2026-12-19 12:52:41,924 [    INFO] [115/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-05_ophys.nwb: 3 issues
+2026-12-19 12:52:42,138 [    INFO] [116/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-24_ophys.nwb: 3 issues
+2026-12-19 12:52:42,510 [    INFO] [117/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-12-09_ophys.nwb: 3 issues
+2026-12-19 12:52:43,087 [    INFO] [118/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-22_ophys.nwb: 3 issues
+2026-12-19 12:52:43,867 [    INFO] [119/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-07-15_ophys.nwb: 3 issues
+2026-12-19 12:52:44,018 [    INFO] [120/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-16_ophys.nwb: 3 issues
+2026-12-19 12:52:44,509 [    INFO] [121/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-11-24_ophys.nwb: 3 issues
+2026-12-19 12:52:45,510 [    INFO] [122/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-13_ophys.nwb: 3 issues
+2026-12-19 12:52:45,545 [    INFO] [123/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-17_ophys.nwb: 3 issues
+2026-12-19 12:52:45,726 [    INFO] [124/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-06-06_ophys.nwb: 3 issues
+2026-12-19 12:52:46,214 [    INFO] [125/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2022-01-11_ophys.nwb: 3 issues
+2026-12-19 12:52:46,614 [    INFO] [126/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2022-01-12_ophys.nwb: 3 issues
+2026-12-19 12:52:48,170 [    INFO] [127/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-09-14_ophys.nwb: 3 issues
+2026-12-19 12:52:48,201 [    INFO] [128/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-08-14_ophys.nwb: 3 issues
+2026-12-19 12:52:48,326 [    INFO] [129/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-09-15_ophys.nwb: 3 issues
+2026-12-19 12:52:49,203 [    INFO] [130/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-08-12_ophys.nwb: 3 issues
+2026-12-19 12:52:49,694 [    INFO] [131/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-08-11_ophys.nwb: 3 issues
+2026-12-19 12:52:49,718 [    INFO] [132/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-12-08_ophys.nwb: 3 issues
+2026-12-19 12:52:50,333 [    INFO] [133/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-09-12_ophys.nwb: 3 issues
+2026-12-19 12:52:50,574 [    INFO] [134/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-12-21_ophys.nwb: 3 issues
+2026-12-19 12:52:52,239 [    INFO] [135/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-03_ophys.nwb: 3 issues
+2026-12-19 12:52:52,489 [    INFO] [136/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-19 12:52:52,662 [    INFO] [137/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-22_ophys.nwb: 3 issues
+2026-12-19 12:52:52,949 [    INFO] [138/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-20_ophys.nwb: 3 issues
+2026-12-19 12:52:53,740 [    INFO] [139/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-12-24_ophys.nwb: 3 issues
+2026-12-19 12:52:53,777 [    INFO] [140/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-03_ophys.nwb: 3 issues
+2026-12-19 12:52:54,613 [    INFO] [141/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-18_ophys.nwb: 3 issues
+2026-12-19 12:52:54,625 [    INFO] [142/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-02_ophys.nwb: 3 issues
+2026-12-19 12:52:56,555 [    INFO] [143/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-28_ophys.nwb: 3 issues
+2026-12-19 12:52:56,576 [    INFO] [144/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-27_ophys.nwb: 3 issues
+2026-12-19 12:52:56,855 [    INFO] [145/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-06_ophys.nwb: 3 issues
+2026-12-19 12:52:56,994 [    INFO] [146/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-07_ophys.nwb: 3 issues
+2026-12-19 12:52:57,459 [    INFO] [147/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-05_ophys.nwb: 3 issues
+2026-12-19 12:52:57,558 [    INFO] [148/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-29_ophys.nwb: 3 issues
+2026-12-19 12:52:58,732 [    INFO] [149/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-10-21_ophys.nwb: 3 issues
+2026-12-19 12:52:58,938 [    INFO] [150/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-19 12:53:00,543 [    INFO] [151/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-31_ophys.nwb: 3 issues
+2026-12-19 12:53:00,687 [    INFO] [152/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-19 12:53:01,047 [    INFO] [153/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-09_ophys.nwb: 3 issues
+2026-12-19 12:53:01,133 [    INFO] [154/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-12-18_ophys.nwb: 3 issues
+2026-12-19 12:53:01,261 [    INFO] [155/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-01_ophys.nwb: 3 issues
+2026-12-19 12:53:01,355 [    INFO] [156/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-12-20_ophys.nwb: 3 issues
+2026-12-19 12:53:02,632 [    INFO] [157/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-19_ophys.nwb: 3 issues
+2026-12-19 12:53:03,242 [    INFO] [158/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-19 12:53:04,560 [    INFO] [159/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-30_ophys.nwb: 3 issues
+2026-12-19 12:53:04,795 [    INFO] [160/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-22_ophys.nwb: 3 issues
+2026-12-19 12:53:05,027 [    INFO] [161/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-04-29_ophys.nwb: 3 issues
+2026-12-19 12:53:05,321 [    INFO] [162/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-01_ophys.nwb: 3 issues
+2026-12-19 12:53:05,578 [    INFO] [163/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-04-27_ophys.nwb: 3 issues
+2026-12-19 12:53:05,632 [    INFO] [164/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-07-13_ophys.nwb: 3 issues
+2026-12-19 12:53:06,395 [    INFO] [165/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-07-15_ophys.nwb: 3 issues
+2026-12-19 12:53:07,384 [    INFO] [166/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-04-25_ophys.nwb: 3 issues
+2026-12-19 12:53:08,458 [    INFO] [167/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-06-08_ophys.nwb: 3 issues
+2026-12-19 12:53:08,729 [    INFO] [168/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-06-09_ophys.nwb: 3 issues
+2026-12-19 12:53:09,034 [    INFO] [169/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-06-07_ophys.nwb: 3 issues
+2026-12-19 12:53:09,557 [    INFO] [170/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-11-28_ophys.nwb: 3 issues
+2026-12-19 12:53:09,659 [    INFO] [171/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-07-14_ophys.nwb: 3 issues
+2026-12-19 12:53:09,884 [    INFO] [172/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-11-27_ophys.nwb: 3 issues
+2026-12-19 12:53:10,807 [    INFO] [173/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-19 12:53:11,672 [    INFO] [174/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-19 12:53:12,430 [    INFO] [175/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-28_ophys.nwb: 3 issues
+2026-12-19 12:53:12,744 [    INFO] [176/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-12-01_ophys.nwb: 3 issues
+2026-12-19 12:53:13,026 [    INFO] [177/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-11-30_ophys.nwb: 3 issues
+2026-12-19 12:53:13,246 [    INFO] [178/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-11-29_ophys.nwb: 3 issues
+2026-12-19 12:53:13,565 [    INFO] [179/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-30_ophys.nwb: 3 issues
+2026-12-19 12:53:13,662 [    INFO] [180/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-10-27_ophys.nwb: 3 issues
+2026-12-19 12:53:14,870 [    INFO] [181/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2023-01-04_ophys.nwb: 3 issues
+2026-12-19 12:53:15,618 [    INFO] [182/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-29_ophys.nwb: 3 issues
+2026-12-19 12:53:16,218 [    INFO] [183/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-05_ophys.nwb: 3 issues
+2026-12-19 12:53:16,815 [    INFO] [184/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-12-30_ophys.nwb: 3 issues
+2026-12-19 12:53:17,070 [    INFO] [185/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-03_ophys.nwb: 3 issues
+2026-12-19 12:53:17,423 [    INFO] [186/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-19 12:53:17,579 [    INFO] [187/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-10-26_ophys.nwb: 3 issues
+2026-12-19 12:53:17,823 [    INFO] [188/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-08-01_ophys.nwb: 3 issues
+2026-12-19 12:53:18,622 [    INFO] [189/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-23_ophys.nwb: 3 issues
+2026-12-19 12:53:19,661 [    INFO] [190/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-06-24_ophys.nwb: 3 issues
+2026-12-19 12:53:20,332 [    INFO] [191/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-08-12_ophys.nwb: 3 issues
+2026-12-19 12:53:20,957 [    INFO] [192/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-01_ophys.nwb: 3 issues
+2026-12-19 12:53:20,959 [    INFO] [193/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-06-30_ophys.nwb: 3 issues
+2026-12-19 12:53:21,213 [    INFO] [194/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-25_ophys.nwb: 3 issues
+2026-12-19 12:53:21,554 [    INFO] [195/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-08-13_ophys.nwb: 3 issues
+2026-12-19 12:53:22,027 [    INFO] [196/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-06_ophys.nwb: 3 issues
+2026-12-19 12:53:22,391 [    INFO] [197/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-06-23_ophys.nwb: 3 issues
+2026-12-19 12:53:23,928 [    INFO] [198/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-07_ophys.nwb: 3 issues
+2026-12-19 12:53:24,331 [    INFO] [199/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-22_ophys.nwb: 3 issues
+2026-12-19 12:53:24,905 [    INFO] [200/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-08-08_ophys.nwb: 3 issues
+2026-12-19 12:53:25,240 [    INFO] [201/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-02_ophys.nwb: 3 issues
+2026-12-19 12:53:25,526 [    INFO] [202/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-27_ophys.nwb: 3 issues
+2026-12-19 12:53:25,775 [    INFO] [203/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-08-10_ophys.nwb: 3 issues
+2026-12-19 12:53:25,907 [    INFO] [204/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-03_ophys.nwb: 3 issues
+2026-12-19 12:53:26,249 [    INFO] [205/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-07-14_ophys.nwb: 3 issues
+2026-12-19 12:53:27,930 [    INFO] [206/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-07-16_ophys.nwb: 3 issues
+2026-12-19 12:53:28,126 [    INFO] [207/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-07-13_ophys.nwb: 3 issues
+2026-12-19 12:53:28,379 [    INFO] [208/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-11_ophys.nwb: 3 issues
+2026-12-19 12:53:30,103 [    INFO] [209/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-19_ophys.nwb: 3 issues
+2026-12-19 12:53:30,310 [    INFO] [210/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-08-09_ophys.nwb: 3 issues
+2026-12-19 12:53:30,362 [    INFO] [211/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-30_ophys.nwb: 3 issues
+2026-12-19 12:53:30,378 [    INFO] [212/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-08-11_ophys.nwb: 3 issues
+2026-12-19 12:53:30,425 [    INFO] [213/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-21_ophys.nwb: 3 issues
+2026-12-19 12:53:32,430 [    INFO] [214/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-07-02_ophys.nwb: 3 issues
+2026-12-19 12:53:32,664 [    INFO] [215/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-13_ophys.nwb: 3 issues
+2026-12-19 12:53:32,711 [    INFO] [216/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-06-01_ophys.nwb: 3 issues
+2026-12-19 12:53:34,399 [    INFO] [217/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-29_ophys.nwb: 3 issues
+2026-12-19 12:53:34,509 [    INFO] [218/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-11_ophys.nwb: 3 issues
+2026-12-19 12:53:34,861 [    INFO] [219/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2023-01-03_ophys.nwb: 3 issues
+2026-12-19 12:53:35,009 [    INFO] [220/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-09_ophys.nwb: 3 issues
+2026-12-19 12:53:35,135 [    INFO] [221/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-26_ophys.nwb: 3 issues
+2026-12-19 12:53:36,630 [    INFO] [222/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2023-01-05_ophys.nwb: 3 issues
+2026-12-19 12:53:36,839 [    INFO] [223/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-24_ophys.nwb: 3 issues
+2026-12-19 12:53:37,094 [    INFO] [224/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2023-01-06_ophys.nwb: 3 issues
+2026-12-19 12:53:38,447 [    INFO] [225/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-30_ophys.nwb: 3 issues
+2026-12-19 12:53:38,883 [    INFO] [226/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-13_ophys.nwb: 3 issues
+2026-12-19 12:53:39,227 [    INFO] [227/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2022-12-20_ophys.nwb: 3 issues
+2026-12-19 12:53:39,234 [    INFO] [228/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-28_ophys.nwb: 3 issues
+2026-12-19 12:53:39,533 [    INFO] [229/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2023-01-01_ophys.nwb: 3 issues
+2026-12-19 12:53:40,577 [    INFO] [230/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-08_ophys.nwb: 3 issues
+2026-12-19 12:53:40,871 [    INFO] [231/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-30_ophys.nwb: 3 issues
+2026-12-19 12:53:41,094 [    INFO] [232/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-12_ophys.nwb: 3 issues
+2026-12-19 12:53:42,117 [    INFO] [233/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-14_ophys.nwb: 3 issues
+2026-12-19 12:53:43,447 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 932
+By severity:
+  ERROR: 233
+  WARNING: 466
+  INFO: 233
+By validator:
+  nwbinspector: 699
+  dandi: 233
+By standard:
+  N/A: 699
+  DANDI-LAYOUT: 233
+2026-12-19 12:53:43,448 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.51.33Z-3806.log
+2026-12-19 12:53:44,083 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.53.44Z-54912.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
