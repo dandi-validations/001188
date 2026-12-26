@@ -1,0 +1,577 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-26T13:41:50+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-26T13:41:50+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001188 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001188 --output ./derivatives bash './code/run.sh' '.' '001188' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001188/draft/dandiset.yaml?versionId=VNTQMaajzmn.opjlzJowIUBlPR4A4Bd9'"...
+2026-12-26T13:41:50+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001188 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-12-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-11-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-05-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2022-01-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-01-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2022-01-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2022-01-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-04-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-07-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-06-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-09-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-10-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-11-04_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-10-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-09-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-11-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-10-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-12-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-09-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-11-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-11-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-11-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2023-01-04_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-12-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-09-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-09-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-11-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-11-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-04_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-09-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-12-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-09-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-10-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-12-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-12-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-12-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-10-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-11-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-10-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-11-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-12-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-12-04_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-10-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-12-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-11-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-06-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-07-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-06-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-06-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-07-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-06-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-07-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2022-12-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2023-01-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2022-12-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2023-01-04_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-12-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-11-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-11-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2022-12-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-12-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2023-01-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-06-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-07-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2023-01-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2023-01-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2022-12-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2023-01-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2023-01-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-04-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-06-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-06-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-04-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-04-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-06-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-05-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-06-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-04-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-06-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-07-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-04-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-06-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-07-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-04-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-06-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-06-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-07-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-07-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-08-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-06-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-08-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-07-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-07-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-06-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-08-09_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-01_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-08-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-08-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-06_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-08-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-08-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-08-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-09-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-08-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-09-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-12-08_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-08-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001188/sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-09-15_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 233)
+Registered 233 of 233 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001188 (--missing-file-content=stream, -J 8) ===
+2026-12-26 13:41:57,026 [    INFO] Validating 233 files
+2026-12-26 13:42:07,323 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:07,737 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:08,478 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:08,657 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:08,663 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:08,955 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:09,252 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:09,250 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:42:09,612 [    INFO] [1/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-30_ophys.nwb: 3 issues
+2026-12-26 13:42:10,117 [    INFO] [2/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-26 13:42:10,490 [    INFO] [3/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-12-09_ophys.nwb: 3 issues
+2026-12-26 13:42:10,646 [    INFO] [4/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-12-07_ophys.nwb: 3 issues
+2026-12-26 13:42:11,119 [    INFO] [5/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2023-01-02_ophys.nwb: 3 issues
+2026-12-26 13:42:11,138 [    INFO] [6/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV4-2022-12-14_ophys.nwb: 3 issues
+2026-12-26 13:42:11,469 [    INFO] [7/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV2-2022-11-26_ophys.nwb: 3 issues
+2026-12-26 13:42:11,768 [    INFO] [8/233] sub-BAYLORJH133/sub-BAYLORJH133_ses-FOV3-2022-11-27_ophys.nwb: 3 issues
+2026-12-26 13:42:15,153 [    INFO] [9/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2023-01-01_ophys.nwb: 3 issues
+2026-12-26 13:42:15,821 [    INFO] [10/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-26_ophys.nwb: 3 issues
+2026-12-26 13:42:15,909 [    INFO] [11/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2023-01-05_ophys.nwb: 3 issues
+2026-12-26 13:42:16,656 [    INFO] [12/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-30_ophys.nwb: 3 issues
+2026-12-26 13:42:16,705 [    INFO] [13/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2023-01-03_ophys.nwb: 3 issues
+2026-12-26 13:42:16,926 [    INFO] [14/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-13_ophys.nwb: 3 issues
+2026-12-26 13:42:17,412 [    INFO] [15/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-06-01_ophys.nwb: 3 issues
+2026-12-26 13:42:17,698 [    INFO] [16/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2023-01-06_ophys.nwb: 3 issues
+2026-12-26 13:42:20,978 [    INFO] [17/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV7-2022-12-13_ophys.nwb: 3 issues
+2026-12-26 13:42:21,313 [    INFO] [18/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV5-2022-12-20_ophys.nwb: 3 issues
+2026-12-26 13:42:21,535 [    INFO] [19/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-30_ophys.nwb: 3 issues
+2026-12-26 13:42:21,970 [    INFO] [20/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-28_ophys.nwb: 3 issues
+2026-12-26 13:42:22,157 [    INFO] [21/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-12_ophys.nwb: 3 issues
+2026-12-26 13:42:22,402 [    INFO] [22/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV3-2022-12-09_ophys.nwb: 3 issues
+2026-12-26 13:42:22,917 [    INFO] [23/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV6-2022-12-24_ophys.nwb: 3 issues
+2026-12-26 13:42:23,080 [    INFO] [24/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-04-29_ophys.nwb: 3 issues
+2026-12-26 13:42:26,240 [    INFO] [25/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-08_ophys.nwb: 3 issues
+2026-12-26 13:42:26,403 [    INFO] [26/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV1-2022-12-14_ophys.nwb: 3 issues
+2026-12-26 13:42:26,848 [    INFO] [27/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-06-30_ophys.nwb: 3 issues
+2026-12-26 13:42:27,380 [    INFO] [28/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV11-2023-04-11_ophys.nwb: 3 issues
+2026-12-26 13:42:27,748 [    INFO] [29/233] sub-BAYLORJH134/sub-BAYLORJH134_ses-FOV13-2023-07-02_ophys.nwb: 3 issues
+2026-12-26 13:42:27,962 [    INFO] [30/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-09-15_ophys.nwb: 3 issues
+2026-12-26 13:42:28,544 [    INFO] [31/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-09-14_ophys.nwb: 3 issues
+2026-12-26 13:42:28,843 [    INFO] [32/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV5-2023-08-14_ophys.nwb: 3 issues
+2026-12-26 13:42:31,640 [    INFO] [33/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-12-08_ophys.nwb: 3 issues
+2026-12-26 13:42:31,845 [    INFO] [34/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-09-12_ophys.nwb: 3 issues
+2026-12-26 13:42:32,170 [    INFO] [35/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV2-2023-08-11_ophys.nwb: 3 issues
+2026-12-26 13:42:33,033 [    INFO] [36/233] sub-BAYLORJH176/sub-BAYLORJH176_ses-FOV3-2023-08-12_ophys.nwb: 3 issues
+2026-12-26 13:42:33,269 [    INFO] [37/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-06-08_ophys.nwb: 3 issues
+2026-12-26 13:42:33,432 [    INFO] [38/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-06-09_ophys.nwb: 3 issues
+2026-12-26 13:42:34,270 [    INFO] [39/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV4-2023-05-01_ophys.nwb: 3 issues
+2026-12-26 13:42:34,308 [    INFO] [40/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-06-02_ophys.nwb: 3 issues
+2026-12-26 13:42:36,787 [    INFO] [41/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-04-29_ophys.nwb: 3 issues
+2026-12-26 13:42:37,464 [    INFO] [42/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV2-2023-06-01_ophys.nwb: 3 issues
+2026-12-26 13:42:37,770 [    INFO] [43/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV1-2023-04-28_ophys.nwb: 3 issues
+2026-12-26 13:42:38,845 [    INFO] [44/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-22_ophys.nwb: 3 issues
+2026-12-26 13:42:39,346 [    INFO] [45/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-07_ophys.nwb: 3 issues
+2026-12-26 13:42:40,022 [    INFO] [46/233] sub-BAYLORJH158/sub-BAYLORJH158_ses-FOV3-2023-04-30_ophys.nwb: 3 issues
+2026-12-26 13:42:40,295 [    INFO] [47/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-22_ophys.nwb: 3 issues
+2026-12-26 13:42:42,705 [    INFO] [48/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-06_ophys.nwb: 3 issues
+2026-12-26 13:42:43,088 [    INFO] [49/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV5-2022-12-01_ophys.nwb: 3 issues
+2026-12-26 13:42:43,417 [    INFO] [50/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-02_ophys.nwb: 3 issues
+2026-12-26 13:42:44,291 [    INFO] [51/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-12-24_ophys.nwb: 3 issues
+2026-12-26 13:42:44,927 [    INFO] [52/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-27_ophys.nwb: 3 issues
+2026-12-26 13:42:45,788 [    INFO] [53/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-26 13:42:45,874 [    INFO] [54/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-26 13:42:46,026 [    INFO] [55/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-26 13:42:50,020 [    INFO] [56/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-26 13:42:50,062 [    INFO] [57/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-05_ophys.nwb: 3 issues
+2026-12-26 13:42:50,115 [    INFO] [58/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-01_ophys.nwb: 3 issues
+2026-12-26 13:42:50,312 [    INFO] [59/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-10-21_ophys.nwb: 3 issues
+2026-12-26 13:42:50,915 [    INFO] [60/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-10-18_ophys.nwb: 3 issues
+2026-12-26 13:42:51,322 [    INFO] [61/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-12-20_ophys.nwb: 3 issues
+2026-12-26 13:42:51,487 [    INFO] [62/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-10-19_ophys.nwb: 3 issues
+2026-12-26 13:42:51,601 [    INFO] [63/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-11-29_ophys.nwb: 3 issues
+2026-12-26 13:42:55,490 [    INFO] [64/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-11-03_ophys.nwb: 3 issues
+2026-12-26 13:42:55,798 [    INFO] [65/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV3-2022-12-21_ophys.nwb: 3 issues
+2026-12-26 13:42:55,850 [    INFO] [66/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-28_ophys.nwb: 3 issues
+2026-12-26 13:42:56,090 [    INFO] [67/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-31_ophys.nwb: 3 issues
+2026-12-26 13:42:56,388 [    INFO] [68/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV2-2022-11-09_ophys.nwb: 3 issues
+2026-12-26 13:42:56,666 [    INFO] [69/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-10-20_ophys.nwb: 3 issues
+2026-12-26 13:42:56,868 [    INFO] [70/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV4-2022-11-30_ophys.nwb: 3 issues
+2026-12-26 13:42:57,717 [    INFO] [71/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV1-2022-12-18_ophys.nwb: 3 issues
+2026-12-26 13:43:00,970 [    INFO] [72/233] sub-BAYLORJH122/sub-BAYLORJH122_ses-FOV7-2022-10-03_ophys.nwb: 3 issues
+2026-12-26 13:43:01,585 [    INFO] [73/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-07_ophys.nwb: 3 issues
+2026-12-26 13:43:02,098 [    INFO] [74/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-03_ophys.nwb: 3 issues
+2026-12-26 13:43:02,229 [    INFO] [75/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-07-22_ophys.nwb: 3 issues
+2026-12-26 13:43:02,393 [    INFO] [76/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-01_ophys.nwb: 3 issues
+2026-12-26 13:43:02,441 [    INFO] [77/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV6-2023-08-12_ophys.nwb: 3 issues
+2026-12-26 13:43:02,547 [    INFO] [78/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-07-13_ophys.nwb: 3 issues
+2026-12-26 13:43:03,175 [    INFO] [79/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-06-23_ophys.nwb: 3 issues
+2026-12-26 13:43:06,202 [    INFO] [80/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-07-25_ophys.nwb: 3 issues
+2026-12-26 13:43:07,444 [    INFO] [81/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-21_ophys.nwb: 3 issues
+2026-12-26 13:43:07,575 [    INFO] [82/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-08-08_ophys.nwb: 3 issues
+2026-12-26 13:43:07,911 [    INFO] [83/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-07-19_ophys.nwb: 3 issues
+2026-12-26 13:43:08,068 [    INFO] [84/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-11_ophys.nwb: 3 issues
+2026-12-26 13:43:08,212 [    INFO] [85/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-23_ophys.nwb: 3 issues
+2026-12-26 13:43:08,501 [    INFO] [86/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-08-01_ophys.nwb: 3 issues
+2026-12-26 13:43:08,760 [    INFO] [87/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-08-11_ophys.nwb: 3 issues
+2026-12-26 13:43:11,826 [    INFO] [88/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-08-09_ophys.nwb: 3 issues
+2026-12-26 13:43:13,246 [    INFO] [89/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV9-2023-07-27_ophys.nwb: 3 issues
+2026-12-26 13:43:13,389 [    INFO] [90/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV8-2023-08-13_ophys.nwb: 3 issues
+2026-12-26 13:43:13,815 [    INFO] [91/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV4-2023-08-10_ophys.nwb: 3 issues
+2026-12-26 13:43:13,938 [    INFO] [92/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV5-2023-07-02_ophys.nwb: 3 issues
+2026-12-26 13:43:14,196 [    INFO] [93/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV7-2023-07-06_ophys.nwb: 3 issues
+2026-12-26 13:43:14,250 [    INFO] [94/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-06-30_ophys.nwb: 3 issues
+2026-12-26 13:43:14,315 [    INFO] [95/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV1-2023-06-24_ophys.nwb: 3 issues
+2026-12-26 13:43:17,347 [    INFO] [96/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV2-2023-07-14_ophys.nwb: 3 issues
+2026-12-26 13:43:18,632 [    INFO] [97/233] sub-BAYLORJH160/sub-BAYLORJH160_ses-FOV3-2023-07-16_ophys.nwb: 3 issues
+2026-12-26 13:43:19,054 [    INFO] [98/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-11-27_ophys.nwb: 3 issues
+2026-12-26 13:43:19,233 [    INFO] [99/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-11-29_ophys.nwb: 3 issues
+2026-12-26 13:43:19,723 [    INFO] [100/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-10-26_ophys.nwb: 3 issues
+2026-12-26 13:43:19,819 [    INFO] [101/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2023-01-04_ophys.nwb: 3 issues
+2026-12-26 13:43:20,125 [    INFO] [102/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-29_ophys.nwb: 3 issues
+2026-12-26 13:43:20,411 [    INFO] [103/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-12-01_ophys.nwb: 3 issues
+2026-12-26 13:43:24,120 [    INFO] [104/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-26 13:43:24,635 [    INFO] [105/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-26 13:43:24,671 [    INFO] [106/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-30_ophys.nwb: 3 issues
+2026-12-26 13:43:25,152 [    INFO] [107/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV1-2022-12-30_ophys.nwb: 3 issues
+2026-12-26 13:43:25,508 [    INFO] [108/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-26 13:43:25,551 [    INFO] [109/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-11-30_ophys.nwb: 3 issues
+2026-12-26 13:43:26,011 [    INFO] [110/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV3-2022-10-28_ophys.nwb: 3 issues
+2026-12-26 13:43:26,799 [    INFO] [111/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV4-2022-10-03_ophys.nwb: 3 issues
+2026-12-26 13:43:29,677 [    INFO] [112/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-10-27_ophys.nwb: 3 issues
+2026-12-26 13:43:32,085 [    INFO] [113/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV5-2022-10-05_ophys.nwb: 3 issues
+2026-12-26 13:43:32,818 [    INFO] [114/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-10-03_ophys.nwb: 3 issues
+2026-12-26 13:43:32,929 [    INFO] [115/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-12-06_ophys.nwb: 3 issues
+2026-12-26 13:43:32,964 [    INFO] [116/233] sub-BAYLORJH118/sub-BAYLORJH118_ses-FOV2-2022-11-28_ophys.nwb: 3 issues
+2026-12-26 13:43:33,146 [    INFO] [117/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-12-05_ophys.nwb: 3 issues
+2026-12-26 13:43:33,194 [    INFO] [118/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-11-07_ophys.nwb: 3 issues
+2026-12-26 13:43:33,404 [    INFO] [119/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV3-2022-11-09_ophys.nwb: 3 issues
+2026-12-26 13:43:35,218 [    INFO] [120/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-11-08_ophys.nwb: 3 issues
+2026-12-26 13:43:37,662 [    INFO] [121/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-12-04_ophys.nwb: 3 issues
+2026-12-26 13:43:38,481 [    INFO] [122/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV2-2022-10-02_ophys.nwb: 3 issues
+2026-12-26 13:43:38,644 [    INFO] [123/233] sub-BAYLORJH123/sub-BAYLORJH123_ses-FOV1-2022-10-01_ophys.nwb: 3 issues
+2026-12-26 13:43:38,970 [    INFO] [124/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-06-07_ophys.nwb: 3 issues
+2026-12-26 13:43:39,056 [    INFO] [125/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-07-13_ophys.nwb: 3 issues
+2026-12-26 13:43:39,155 [    INFO] [126/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-06-09_ophys.nwb: 3 issues
+2026-12-26 13:43:39,307 [    INFO] [127/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-07-15_ophys.nwb: 3 issues
+2026-12-26 13:43:40,835 [    INFO] [128/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-04-25_ophys.nwb: 3 issues
+2026-12-26 13:43:43,075 [    INFO] [129/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-04-29_ophys.nwb: 3 issues
+2026-12-26 13:43:43,987 [    INFO] [130/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV5-2023-06-08_ophys.nwb: 3 issues
+2026-12-26 13:43:44,329 [    INFO] [131/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV4-2023-07-14_ophys.nwb: 3 issues
+2026-12-26 13:43:44,377 [    INFO] [132/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-12_ophys.nwb: 3 issues
+2026-12-26 13:43:44,717 [    INFO] [133/233] sub-BAYLORJH159/sub-BAYLORJH159_ses-FOV1-2023-04-27_ophys.nwb: 3 issues
+2026-12-26 13:43:44,927 [    INFO] [134/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-06_ophys.nwb: 3 issues
+2026-12-26 13:43:44,995 [    INFO] [135/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-11-09_ophys.nwb: 3 issues
+2026-12-26 13:43:46,268 [    INFO] [136/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-30_ophys.nwb: 3 issues
+2026-12-26 13:43:49,455 [    INFO] [137/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-10_ophys.nwb: 3 issues
+2026-12-26 13:43:49,672 [    INFO] [138/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-01_ophys.nwb: 3 issues
+2026-12-26 13:43:50,034 [    INFO] [139/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-16_ophys.nwb: 3 issues
+2026-12-26 13:43:50,401 [    INFO] [140/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-27_ophys.nwb: 3 issues
+2026-12-26 13:43:50,434 [    INFO] [141/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-11-08_ophys.nwb: 3 issues
+2026-12-26 13:43:50,660 [    INFO] [142/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-18_ophys.nwb: 3 issues
+2026-12-26 13:43:51,213 [    INFO] [143/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-26 13:43:51,824 [    INFO] [144/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-29_ophys.nwb: 3 issues
+2026-12-26 13:43:54,939 [    INFO] [145/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-10-08_ophys.nwb: 3 issues
+2026-12-26 13:43:56,709 [    INFO] [146/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV8-2022-10-07_ophys.nwb: 3 issues
+2026-12-26 13:43:56,797 [    INFO] [147/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV4-2022-10-22_ophys.nwb: 3 issues
+2026-12-26 13:43:57,032 [    INFO] [148/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-15_ophys.nwb: 3 issues
+2026-12-26 13:43:57,215 [    INFO] [149/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV3-2022-10-21_ophys.nwb: 3 issues
+2026-12-26 13:43:57,252 [    INFO] [150/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV7-2022-10-23_ophys.nwb: 3 issues
+2026-12-26 13:43:57,274 [    INFO] [151/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV2-2022-10-09_ophys.nwb: 3 issues
+2026-12-26 13:43:57,460 [    INFO] [152/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-04_ophys.nwb: 3 issues
+2026-12-26 13:44:00,632 [    INFO] [153/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV5-2022-10-31_ophys.nwb: 3 issues
+2026-12-26 13:44:02,024 [    INFO] [154/233] sub-BAYLORJH119/sub-BAYLORJH119_ses-FOV1-2022-09-29_ophys.nwb: 3 issues
+2026-12-26 13:44:02,396 [    INFO] [155/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-07-12_ophys.nwb: 3 issues
+2026-12-26 13:44:02,482 [    INFO] [156/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-08_ophys.nwb: 3 issues
+2026-12-26 13:44:02,622 [    INFO] [157/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV2-2022-12-14_ophys.nwb: 3 issues
+2026-12-26 13:44:02,974 [    INFO] [158/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-29_ophys.nwb: 3 issues
+2026-12-26 13:44:03,214 [    INFO] [159/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-06-07_ophys.nwb: 3 issues
+2026-12-26 13:44:03,240 [    INFO] [160/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-07-15_ophys.nwb: 3 issues
+2026-12-26 13:44:06,117 [    INFO] [161/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-07-13_ophys.nwb: 3 issues
+2026-12-26 13:44:07,710 [    INFO] [162/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-27_ophys.nwb: 3 issues
+2026-12-26 13:44:07,892 [    INFO] [163/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-06-17_ophys.nwb: 3 issues
+2026-12-26 13:44:08,024 [    INFO] [164/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-26_ophys.nwb: 3 issues
+2026-12-26 13:44:08,064 [    INFO] [165/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV11-2023-04-07_ophys.nwb: 3 issues
+2026-12-26 13:44:08,535 [    INFO] [166/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-10_ophys.nwb: 3 issues
+2026-12-26 13:44:08,767 [    INFO] [167/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2022-12-21_ophys.nwb: 3 issues
+2026-12-26 13:44:08,769 [    INFO] [168/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2023-01-04_ophys.nwb: 3 issues
+2026-12-26 13:44:11,529 [    INFO] [169/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-06-09_ophys.nwb: 3 issues
+2026-12-26 13:44:12,975 [    INFO] [170/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-28_ophys.nwb: 3 issues
+2026-12-26 13:44:13,938 [    INFO] [171/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-15_ophys.nwb: 3 issues
+2026-12-26 13:44:14,113 [    INFO] [172/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV8-2022-12-23_ophys.nwb: 3 issues
+2026-12-26 13:44:14,383 [    INFO] [173/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-06-08_ophys.nwb: 3 issues
+2026-12-26 13:44:14,513 [    INFO] [174/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-29_ophys.nwb: 3 issues
+2026-12-26 13:44:14,565 [    INFO] [175/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV14-2023-04-10_ophys.nwb: 3 issues
+2026-12-26 13:44:14,779 [    INFO] [176/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV7-2023-01-02_ophys.nwb: 3 issues
+2026-12-26 13:44:17,401 [    INFO] [177/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV12-2023-04-08_ophys.nwb: 3 issues
+2026-12-26 13:44:18,383 [    INFO] [178/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV13-2023-04-09_ophys.nwb: 3 issues
+2026-12-26 13:44:19,985 [    INFO] [179/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV4-2022-12-27_ophys.nwb: 3 issues
+2026-12-26 13:44:20,121 [    INFO] [180/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-20_ophys.nwb: 3 issues
+2026-12-26 13:44:20,279 [    INFO] [181/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-14_ophys.nwb: 3 issues
+2026-12-26 13:44:20,323 [    INFO] [182/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-07_ophys.nwb: 3 issues
+2026-12-26 13:44:20,679 [    INFO] [183/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-11-04_ophys.nwb: 3 issues
+2026-12-26 13:44:21,075 [    INFO] [184/233] sub-BAYLORJH130/sub-BAYLORJH130_ses-FOV5-2022-12-19_ophys.nwb: 3 issues
+2026-12-26 13:44:23,221 [    INFO] [185/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-22_ophys.nwb: 3 issues
+2026-12-26 13:44:23,862 [    INFO] [186/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-03_ophys.nwb: 3 issues
+2026-12-26 13:44:25,221 [    INFO] [187/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV3-2022-10-19_ophys.nwb: 3 issues
+2026-12-26 13:44:25,498 [    INFO] [188/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-17_ophys.nwb: 3 issues
+2026-12-26 13:44:26,505 [    INFO] [189/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-06_ophys.nwb: 3 issues
+2026-12-26 13:44:26,933 [    INFO] [190/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-26_ophys.nwb: 3 issues
+2026-12-26 13:44:26,974 [    INFO] [191/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-09-30_ophys.nwb: 3 issues
+2026-12-26 13:44:27,187 [    INFO] [192/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV6-2022-10-05_ophys.nwb: 3 issues
+2026-12-26 13:44:28,796 [    INFO] [193/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV1-2022-10-08_ophys.nwb: 3 issues
+2026-12-26 13:44:29,494 [    INFO] [194/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-09_ophys.nwb: 3 issues
+2026-12-26 13:44:30,586 [    INFO] [195/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-15_ophys.nwb: 3 issues
+2026-12-26 13:44:31,160 [    INFO] [196/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-16_ophys.nwb: 3 issues
+2026-12-26 13:44:32,192 [    INFO] [197/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV2-2022-10-18_ophys.nwb: 3 issues
+2026-12-26 13:44:32,370 [    INFO] [198/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV7-2022-10-28_ophys.nwb: 3 issues
+2026-12-26 13:44:32,574 [    INFO] [199/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV4-2022-10-12_ophys.nwb: 3 issues
+2026-12-26 13:44:32,744 [    INFO] [200/233] sub-BAYLORJH117/sub-BAYLORJH117_ses-FOV8-2022-10-31_ophys.nwb: 3 issues
+2026-12-26 13:44:34,337 [    INFO] [201/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-17_ophys.nwb: 3 issues
+2026-12-26 13:44:35,144 [    INFO] [202/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-09_ophys.nwb: 3 issues
+2026-12-26 13:44:36,064 [    INFO] [203/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-25_ophys.nwb: 3 issues
+2026-12-26 13:44:36,339 [    INFO] [204/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-01-17_ophys.nwb: 3 issues
+2026-12-26 13:44:37,843 [    INFO] [205/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-05-23_ophys.nwb: 3 issues
+2026-12-26 13:44:37,929 [    INFO] [206/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-11-24_ophys.nwb: 3 issues
+2026-12-26 13:44:38,306 [    INFO] [207/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2022-01-11_ophys.nwb: 3 issues
+2026-12-26 13:44:38,768 [    INFO] [208/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-17_ophys.nwb: 3 issues
+2026-12-26 13:44:40,577 [    INFO] [209/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-06-06_ophys.nwb: 3 issues
+2026-12-26 13:44:41,463 [    INFO] [210/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV8-2022-05-05_ophys.nwb: 3 issues
+2026-12-26 13:44:42,036 [    INFO] [211/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-24_ophys.nwb: 3 issues
+2026-12-26 13:44:42,244 [    INFO] [212/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-12_ophys.nwb: 3 issues
+2026-12-26 13:44:43,105 [    INFO] [213/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-14_ophys.nwb: 3 issues
+2026-12-26 13:44:43,378 [    INFO] [214/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-23_ophys.nwb: 3 issues
+2026-12-26 13:44:43,859 [    INFO] [215/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2022-01-12_ophys.nwb: 3 issues
+2026-12-26 13:44:43,934 [    INFO] [216/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-15_ophys.nwb: 3 issues
+2026-12-26 13:44:45,742 [    INFO] [217/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV5-2021-12-21_ophys.nwb: 3 issues
+2026-12-26 13:44:47,430 [    INFO] [218/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2022-02-15_ophys.nwb: 3 issues
+2026-12-26 13:44:48,150 [    INFO] [219/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-19_ophys.nwb: 3 issues
+2026-12-26 13:44:48,316 [    INFO] [220/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-16_ophys.nwb: 3 issues
+2026-12-26 13:44:48,436 [    INFO] [221/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV1-2021-12-09_ophys.nwb: 3 issues
+2026-12-26 13:44:49,026 [    INFO] [222/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-04-28_ophys.nwb: 3 issues
+2026-12-26 13:44:49,285 [    INFO] [223/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2021-12-15_ophys.nwb: 3 issues
+2026-12-26 13:44:49,420 [    INFO] [224/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV7-2022-05-13_ophys.nwb: 3 issues
+2026-12-26 13:44:51,086 [    INFO] [225/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-22_ophys.nwb: 3 issues
+2026-12-26 13:44:53,007 [    INFO] [226/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-05-07_ophys.nwb: 3 issues
+2026-12-26 13:44:53,481 [    INFO] [227/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2022-01-07_ophys.nwb: 3 issues
+2026-12-26 13:44:53,721 [    INFO] [228/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV3-2021-12-13_ophys.nwb: 3 issues
+2026-12-26 13:44:54,072 [    INFO] [229/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV6-2022-07-15_ophys.nwb: 3 issues
+2026-12-26 13:44:54,524 [    INFO] [230/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV2-2021-12-19_ophys.nwb: 3 issues
+2026-12-26 13:44:54,651 [    INFO] [231/233] sub-BAYLORJH035/sub-BAYLORJH035_ses-FOV4-2022-02-18_ophys.nwb: 3 issues
+2026-12-26 13:44:54,656 [    INFO] [232/233] sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-01_ophys.nwb: 3 issues
+2026-12-26 13:44:56,398 [    INFO] [233/233] sub-BAYLORJH116/sub-BAYLORJH116_ses-FOV1-2022-10-27_ophys.nwb: 3 issues
+2026-12-26 13:44:57,664 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 932
+By severity:
+  ERROR: 233
+  WARNING: 466
+  INFO: 233
+By validator:
+  nwbinspector: 699
+  dandi: 233
+By standard:
+  N/A: 699
+  DANDI-LAYOUT: 233
+2026-12-26 13:44:57,665 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.41.55Z-4024.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-26 13:44:58,276 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.44.58Z-55193.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001188/001188/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001188/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-26T13:44:59+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001188 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001188 --output ./derivatives bash './code/run.sh' '.' '001188' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001188/draft/dandiset.yaml?versionId=VNTQMaajzmn.opjlzJowIUBlPR4A4Bd9'
+Log files location: ./logs/duct_
+Wall Clock Time: 188.501 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 2.1 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 133.2 GB
+Memory Peak Percentage: 13.30%
+Memory Average Percentage: 11.87%
+CPU Peak Usage: 437.50%
+Average CPU Usage: 126.28%
+
